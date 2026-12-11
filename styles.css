@@ -14,3 +14,9 @@ footer{padding:28px clamp(22px,6vw,90px);display:flex;align-items:center;justify
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px}.hero figure{max-width:700px}.two-col,.program-grid{grid-template-columns:1fr;gap:28px}.section{padding-top:65px;padding-bottom:65px}}
 @media(max-width:520px){header{height:70px}nav{gap:14px}nav a{font-size:.78rem}.meta{flex-direction:column;gap:8px}.schedule li{grid-template-columns:112px 1fr;gap:12px;font-size:.9rem}.venue-card{flex-direction:column}.venue-side{gap:15px}footer{flex-wrap:wrap}footer p{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Institutional logos */
+.institutions{padding:30px clamp(22px,6vw,90px);background:#fff;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:clamp(28px,6vw,76px)}
+.institutions img{display:block;width:auto;height:88px;max-width:min(42vw,210px);object-fit:contain}
+.institutions .department-logo{height:82px;max-width:min(32vw,150px)}
+@media(max-width:520px){.institutions{gap:24px;padding:24px 18px}.institutions img{height:72px;max-width:48vw}.institutions .department-logo{height:68px;max-width:34vw}}
