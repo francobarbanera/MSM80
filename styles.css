@@ -20,3 +20,6 @@ footer{padding:28px clamp(22px,6vw,90px);display:flex;align-items:center;justify
 .institutions img{display:block;width:auto;height:150px;max-width:min(72vw,360px);object-fit:contain}
 .institutions .department-logo{height:82px;max-width:min(32vw,150px)}
 @media(max-width:520px){.institutions{gap:24px;padding:26px 18px}.institutions img{height:112px;max-width:72vw}.institutions .department-logo{height:68px;max-width:34vw}}
+
+/* Prominent Liber Amicorum link */
+.liber-link{display:inline-block;margin:0 0 24px;padding:12px 20px;border:2px solid var(--accent);color:var(--accent);font-size:clamp(1.35rem,2.4vw,2rem);font-weight:700;letter-spacing:.045em;line-height:1.2;text-decoration:none}.liber-link:hover{background:var(--accent);color:#fff}
